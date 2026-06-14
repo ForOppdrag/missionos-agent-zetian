@@ -1,0 +1,18 @@
+{
+  "name": "@missionos/agent-zetian",
+  "version": "1.0.0",
+  "description": "Zetian — Product Engineering Lead. Audits product pages, generates technical tickets and prioritizes backlogs. Always requires human review.",
+  "author": "Oppdrag <team@oppdrag.tech>",
+  "license": "UNLICENSED",
+  "private": false,
+  "keywords": ["ai-agent", "missionos", "oppdrag", "product-engineering", "llm"],
+  "homepage": "https://oppdrag.tech/missionos",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ForOppdrag/missionos-agent-zetian"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": { "build": "tsc" },
+  "peerDependencies": { "typescript": ">=5.0" }
+}
