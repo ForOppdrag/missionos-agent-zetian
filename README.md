@@ -81,6 +81,14 @@ Zetian has **read-only** access to product context. She cannot push code, modify
 
 ---
 
+## Repository scope
+
+This public repository documents an agent interface in the MissionOS ecosystem. The proprietary implementation and platform runtime are not distributed here. API examples describe the platform contract, not a standalone hosted service or a verified performance benchmark.
+
+Audit suggestions are advisory. Confirm findings with appropriate measurement tools and human review before modifying production systems.
+
+Related documentation: [Oppdrag.tech GitHub profile](https://github.com/ForOppdrag) · [Company website](https://oppdrag.tech/).
+
 ## License
 
 `UNLICENSED` — Implementation is proprietary to [Oppdrag](https://oppdrag.tech).  
